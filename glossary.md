@@ -21,7 +21,7 @@ Contracts:
 1. **CryptoFiat**
     root contract that links to sub-contracts
 
-1. **Data** provides general purpose set and get for other contracts. All other contracts save most of the date in this contract. It needs to be a separate contract so that we don't need to migrate data from the previous contract.
+1. **Data** contract provides general purpose data-store for other contracts. All other contracts save most of the date in this contract. It needs to be a separate contract so that we don't need to migrate data from the previous contract.
 
 1. **Accounts** contract provides facilities for querying the account status via statusOf (and for convenience isApproved, isClosed, isFrozen) and balance via balanceOf. It can be used to make transfers with transfer.
 
